@@ -3,6 +3,7 @@ import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 
 const LINE =
+  // One-line wallet horoscope for next week: the market mood in a single sentence.
   "Your wallet's stars align next week: one green candle, then red, then you refreshing the chart at 3am anyway.";
 
 const outDir =
